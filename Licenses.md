@@ -1,5 +1,12 @@
 This documents how to use the licenses API.
 
+To start using the classes and call the plugin endpoints first you need an instance of the main class.
+
+```php
+use IdeoLogix\DigitalLicenseManagerClient\Service;
+$service = new Service( 'http://dlm.test', 'ck_XXXX', 'cs_XXXX' );
+```
+
 ### 1. Retrieving Licenses
 
 To retrieve list of licenses from the REST API you can do something like this:
