@@ -23,114 +23,44 @@ var_dump($response->get_data());
 ##### Output
 
 ```php
-array(10) {
-  [0]=>
-  array(16) {
-    ["id"]=>
-    int(2)
-    ["order_id"]=>
-    int(23)
-    ["product_id"]=>
-    int(12)
-    ["user_id"]=>
-    int(1)
-    ["license_key"]=>
-    string(19) "ABCZ-AC15-352C-21ZW"
-    ["expires_at"]=>
-    string(19) "2021-06-07 00:00:00"
-    ["valid_for"]=>
-    int(365)
-    ["source"]=>
-    int(1)
-    ["status"]=>
-    int(1)
-    ["times_activated"]=>
-    int(0)
-    ["activations_limit"]=>
-    int(5)
-    ["is_expired"]=>
-    bool(true)
-    ["created_at"]=>
-    string(19) "2021-06-07 00:31:32"
-    ["created_by"]=>
-    int(1)
-    ["updated_at"]=>
-    string(19) "2021-07-07 14:03:08"
-    ["updated_by"]=>
-    int(1)
-  }
-  [1]=>
-  array(16) {
-    ["id"]=>
-    int(3)
-    ["order_id"]=>
-    int(24)
-    ["product_id"]=>
-    int(12)
-    ["user_id"]=>
-    int(1)
-    ["license_key"]=>
-    string(19) "W0Z2-5203-CCA1-Z055"
-    ["expires_at"]=>
-    string(19) "2022-06-07 00:00:00"
-    ["valid_for"]=>
-    int(365)
-    ["source"]=>
-    int(1)
-    ["status"]=>
-    int(2)
-    ["times_activated"]=>
-    int(0)
-    ["activations_limit"]=>
-    int(5)
-    ["is_expired"]=>
-    bool(false)
-    ["created_at"]=>
-    string(19) "2021-06-07 00:39:34"
-    ["created_by"]=>
-    int(1)
-    ["updated_at"]=>
-    string(19) "2021-06-20 21:26:27"
-    ["updated_by"]=>
-    int(1)
-  }
-  [2]=>
-  array(16) {
-    ["id"]=>
-    int(5)
-    ["order_id"]=>
-    int(39)
-    ["product_id"]=>
-    int(12)
-    ["user_id"]=>
-    int(1)
-    ["license_key"]=>
-    string(19) "Z09Z-D0DZ-9A29-3BCD"
-    ["expires_at"]=>
-    NULL
-    ["valid_for"]=>
-    int(365)
-    ["source"]=>
-    int(1)
-    ["status"]=>
-    int(2)
-    ["times_activated"]=>
-    int(5)
-    ["activations_limit"]=>
-    int(5)
-    ["is_expired"]=>
-    bool(false)
-    ["created_at"]=>
-    string(19) "2021-06-27 16:58:10"
-    ["created_by"]=>
-    int(1)
-    ["updated_at"]=>
-    string(19) "2021-07-09 21:54:24"
-    ["updated_by"]=>
-    int(1)
-  }
-  ...
-}
+Array
+(
+    [0] => Array
+        (
+            [id] => 2
+            [order_id] => 23
+            [product_id] => 12
+            [user_id] => 1
+            [license_key] => ABCZ-AC15-352C-21ZW
+            [expires_at] => 2021-06-07 00:00:00
+            [valid_for] => 365
+            [source] => 1
+            [status] => 1
+            [times_activated] => 0
+            [activations_limit] => 5
+            [is_expired] => 1
+            [created_at] => 2021-06-07 00:31:32
+            [updated_at] => 2021-07-07 14:03:08
+        )
+
+    [1] => Array
+        (
+            [id] => 3
+            [order_id] => 24
+            [product_id] => 12
+            [user_id] => 1
+            [license_key] => W0Z2-5203-CCA1-Z055
+            [expires_at] => 2022-06-07 00:00:00
+            [valid_for] => 365
+            [source] => 1
+            [status] => 2
+            [times_activated] => 0
+            [activations_limit] => 5
+            [is_expired] => 
+            [created_at] => 2021-06-07 00:39:34
+            [updated_at] => 2021-06-20 21:26:27
+        )
+)
 ```
 
 ### 2. Retrieving Single License
