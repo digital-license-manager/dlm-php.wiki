@@ -2,10 +2,14 @@ This documents how to use the licenses API.
 
 To start using the classes and call the plugin endpoints first you need an instance of the main class.
 
+## Initializing
+
 ```php
 use IdeoLogix\DigitalLicenseManagerClient\Service;
 $service = new Service( 'http://dlm.test', 'ck_XXXX', 'cs_XXXX' );
 ```
+
+## License API
 
 ### 1. Retrieving Licenses
 
