@@ -56,7 +56,7 @@ Array
             [status] => 2
             [times_activated] => 0
             [activations_limit] => 5
-            [is_expired] => 
+            [is_expired] => 0
             [created_at] => 2021-06-07 00:39:34
             [updated_at] => 2021-06-20 21:26:27
         )
@@ -88,7 +88,7 @@ Array
     [status] => 2
     [times_activated] => 5
     [activations_limit] => 5
-    [is_expired] => false
+    [is_expired] => 0
     [created_at] => 2021-07-25 09:38:12
     [updated_at] => 2021-07-25 09:38:12
     [activations] => Array
