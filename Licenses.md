@@ -98,11 +98,11 @@ Array
                     [id] => 11
                     [token] => fa587c7786608c8fef4684f2d5452578321a3635
                     [license_id] => 33
-                    [label] => 
+                    [label] => NULL
                     [source] => 2
                     [ip_address] => 127.0.0.1
                     [user_agent] => ''
-                    [meta_data] => Array( )
+                    [meta_data] => Array()
                     [created_at] => 2021-07-30 16:37:53
                     [updated_at] => 2021-08-22 17:27:35
                     [deactivated_at] => NULL
@@ -113,11 +113,11 @@ Array
                     [id] => 12
                     [token] => 7ebb5cc3be72451894ce1241165de263731ee87e
                     [license_id] => 33
-                    [label] => 
+                    [label] => NULL
                     [source] => 2
                     [ip_address] => 127.0.0.1
                     [user_agent] => ''
-                    [meta_data] => Array( )
+                    [meta_data] => Array()
                     [created_at] => 2021-07-30 16:39:09
                     [updated_at] => NULL
                     [deactivated_at] => NULL
@@ -133,43 +133,42 @@ To activate a License through the REST API you can do something like this:
 Note: Please store the token somewhere secure because it will be needed for deactivation and validation of the license.
 
 ```php
-$response = $service->licenses()->activate('DWA9-AAZZ-3199-Z312');
+$response = $service->licenses()->activate('DWA9-AAZZ-3199-Z312', ['label' => 'Device #15'] );
 var_dump($response->get_data());
 ```
 
 ##### Output
 
 ```php
-array (size=12)
-  'id' => int 15
-  'token' => string '86a986960b5024d93eb7b023c3ffcc0092f2c8ee' (length=40)
-  'license_id' => int 33
-  'label' => null
-  'source' => int 2
-  'ip_address' => string '127.0.0.1' (length=9)
-  'user_agent' => null
-  'meta_data' => 
-    array (size=0)
-      empty
-  'created_at' => string '2021-07-30 17:00:52' (length=19)
-  'updated_at' => null
-  'deactivated_at' => null
-  'license' => 
-    array (size=16)
-      'id' => int 33
-      'order_id' => int 56
-      'product_id' => int 12
-      'user_id' => int 1
-      'license_key' => string 'DWA9-AAZZ-3199-Z312' (length=19)
-      'expires_at' => string '2022-07-25 09:38:12' (length=19)
-      'valid_for' => int 365
-      'source' => int 1
-      'status' => int 2
-      'times_activated' => int 5
-      'activations_limit' => int 5
-      'is_expired' => boolean false
-      'created_at' => string '2021-07-25 09:38:12' (length=19)
-      'created_by' => int 1
-      'updated_at' => string '2021-07-25 09:38:12' (length=19)
-      'updated_by' => int 1
+Array
+(
+    [id] => 16
+    [token] => f42bf5a325f42747972de774ce344a5fef6a3bbd
+    [license_id] => 33
+    [label] => 'Device #15'
+    [source] => 2
+    [ip_address] => 127.0.0.1
+    [user_agent] => DLM cURL Client v10
+    [meta_data] => Array ()
+    [created_at] => 2021-08-23 10:55:18
+    [updated_at] => NULL
+    [deactivated_at] => NULL
+    [license] => Array
+        (
+            [id] => 33
+            [order_id] => 56
+            [product_id] => 12
+            [user_id] => 1
+            [license_key] => DWA9-AAZZ-3199-Z312
+            [expires_at] => 2022-07-25 09:38:12
+            [valid_for] => 365
+            [source] => 1
+            [status] => 2
+            [times_activated] => 3
+            [activations_limit] => 5
+            [is_expired] => 0
+            [created_at] => 2021-07-25 09:38:12
+            [updated_at] => 2021-07-25 09:38:12
+        )
+)
 ```
