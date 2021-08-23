@@ -17,7 +17,7 @@ To retrieve list of licenses from the REST API you can do something like this:
 
 ```php
 $response = $service->lisenses()->get(['per_page' => 10]);
-var_dump($response->get_data());
+print_r($response->get_data());
 ```
 
 ##### Output
@@ -69,7 +69,7 @@ To retrieve single license from the REST API you can do something like this:
 
 ```php
 $response = $api->licenses()->find( 'DWA9-AAZZ-3199-Z312' );
-var_dump($response->get_data());
+print_r($response->get_data());
 ```
 
 ##### Output
@@ -134,7 +134,7 @@ Note: Please store the token somewhere secure because it will be needed for deac
 
 ```php
 $response = $service->licenses()->activate('DWA9-AAZZ-3199-Z312', ['label' => 'Device #15'] );
-var_dump($response->get_data());
+print_r($response->get_data());
 ```
 
 ##### Output
