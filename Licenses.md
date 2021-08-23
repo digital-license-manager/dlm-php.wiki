@@ -16,7 +16,7 @@ $response = $service->lisenses()->get(['per_page' => 10]);
 var_dump($response->get_data());
 ```
 
-##### Response
+##### Output
 
 ```php
 array (size=9)
