@@ -23,44 +23,114 @@ var_dump($response->get_data());
 ##### Output
 
 ```php
-array (size=9)
-  0 => 
-    array (size=16)
-      'id' => int 2
-      'order_id' => int 23
-      'product_id' => int 12
-      'user_id' => int 1
-      'license_key' => string 'ABCZ-AC15-352C-21ZW' (length=19)
-      'expires_at' => string '2021-06-07 00:00:00' (length=19)
-      'valid_for' => int 365
-      'source' => int 1
-      'status' => int 1
-      'times_activated' => int 0
-      'activations_limit' => int 5
-      'is_expired' => boolean true
-      'created_at' => string '2021-06-07 00:31:32' (length=19)
-      'created_by' => int 1
-      'updated_at' => string '2021-07-07 14:03:08' (length=19)
-      'updated_by' => int 1
-  1 => 
-    array (size=16)
-      'id' => int 3
-      'order_id' => int 24
-      'product_id' => int 12
-      'user_id' => int 1
-      'license_key' => string 'W0Z2-5203-CCA1-Z055' (length=19)
-      'expires_at' => string '2022-06-07 00:00:00' (length=19)
-      'valid_for' => int 365
-      'source' => int 1
-      'status' => int 2
-      'times_activated' => int 0
-      'activations_limit' => int 5
-      'is_expired' => boolean false
-      'created_at' => string '2021-06-07 00:39:34' (length=19)
-      'created_by' => int 1
-      'updated_at' => string '2021-06-20 21:26:27' (length=19)
-      'updated_by' => int 1
-...
+array(10) {
+  [0]=>
+  array(16) {
+    ["id"]=>
+    int(2)
+    ["order_id"]=>
+    int(23)
+    ["product_id"]=>
+    int(12)
+    ["user_id"]=>
+    int(1)
+    ["license_key"]=>
+    string(19) "ABCZ-AC15-352C-21ZW"
+    ["expires_at"]=>
+    string(19) "2021-06-07 00:00:00"
+    ["valid_for"]=>
+    int(365)
+    ["source"]=>
+    int(1)
+    ["status"]=>
+    int(1)
+    ["times_activated"]=>
+    int(0)
+    ["activations_limit"]=>
+    int(5)
+    ["is_expired"]=>
+    bool(true)
+    ["created_at"]=>
+    string(19) "2021-06-07 00:31:32"
+    ["created_by"]=>
+    int(1)
+    ["updated_at"]=>
+    string(19) "2021-07-07 14:03:08"
+    ["updated_by"]=>
+    int(1)
+  }
+  [1]=>
+  array(16) {
+    ["id"]=>
+    int(3)
+    ["order_id"]=>
+    int(24)
+    ["product_id"]=>
+    int(12)
+    ["user_id"]=>
+    int(1)
+    ["license_key"]=>
+    string(19) "W0Z2-5203-CCA1-Z055"
+    ["expires_at"]=>
+    string(19) "2022-06-07 00:00:00"
+    ["valid_for"]=>
+    int(365)
+    ["source"]=>
+    int(1)
+    ["status"]=>
+    int(2)
+    ["times_activated"]=>
+    int(0)
+    ["activations_limit"]=>
+    int(5)
+    ["is_expired"]=>
+    bool(false)
+    ["created_at"]=>
+    string(19) "2021-06-07 00:39:34"
+    ["created_by"]=>
+    int(1)
+    ["updated_at"]=>
+    string(19) "2021-06-20 21:26:27"
+    ["updated_by"]=>
+    int(1)
+  }
+  [2]=>
+  array(16) {
+    ["id"]=>
+    int(5)
+    ["order_id"]=>
+    int(39)
+    ["product_id"]=>
+    int(12)
+    ["user_id"]=>
+    int(1)
+    ["license_key"]=>
+    string(19) "Z09Z-D0DZ-9A29-3BCD"
+    ["expires_at"]=>
+    NULL
+    ["valid_for"]=>
+    int(365)
+    ["source"]=>
+    int(1)
+    ["status"]=>
+    int(2)
+    ["times_activated"]=>
+    int(5)
+    ["activations_limit"]=>
+    int(5)
+    ["is_expired"]=>
+    bool(false)
+    ["created_at"]=>
+    string(19) "2021-06-27 16:58:10"
+    ["created_by"]=>
+    int(1)
+    ["updated_at"]=>
+    string(19) "2021-07-09 21:54:24"
+    ["updated_by"]=>
+    int(1)
+  }
+  ...
+}
 ```
 
 ### 2. Retrieving Single License
@@ -75,56 +145,122 @@ var_dump($response->get_data());
 ##### Output
 
 ```php
-array (size=17)
-  'id' => int 33
-  'order_id' => int 56
-  'product_id' => int 12
-  'user_id' => int 1
-  'license_key' => string 'DWA9-AAZZ-3199-Z312' (length=19)
-  'expires_at' => string '2022-07-25 09:38:12' (length=19)
-  'valid_for' => int 365
-  'source' => int 1
-  'status' => int 2
-  'times_activated' => int 5
-  'activations_limit' => int 5
-  'is_expired' => boolean false
-  'created_at' => string '2021-07-25 09:38:12' (length=19)
-  'created_by' => int 1
-  'updated_at' => string '2021-07-25 09:38:12' (length=19)
-  'updated_by' => int 1
-  'activations' => 
-    array (size=5)
-      0 => 
-        array (size=11)
-          'id' => int 11
-          'token' => string 'fa587c7786608c8fef4684f2d5452578321a3635' (length=40)
-          'license_id' => int 33
-          'label' => null
-          'source' => int 2
-          'ip_address' => string '127.0.0.1' (length=9)
-          'user_agent' => null
-          'meta_data' => 
-            array (size=0)
-              ...
-          'created_at' => string '2021-07-30 16:37:53' (length=19)
-          'updated_at' => null
-          'deactivated_at' => null
-      1 => 
-        array (size=11)
-          'id' => int 12
-          'token' => string '7ebb5cc3be72451894ce1241165de263731ee87e' (length=40)
-          'license_id' => int 33
-          'label' => null
-          'source' => int 2
-          'ip_address' => string '127.0.0.1' (length=9)
-          'user_agent' => null
-          'meta_data' => 
-            array (size=0)
-              ...
-          'created_at' => string '2021-07-30 16:39:09' (length=19)
-          'updated_at' => null
-          'deactivated_at' => null
-        ...
+array(17) {
+  ["id"]=>
+  int(33)
+  ["order_id"]=>
+  int(56)
+  ["product_id"]=>
+  int(12)
+  ["user_id"]=>
+  int(1)
+  ["license_key"]=>
+  string(19) "DWA9-AAZZ-3199-Z312"
+  ["expires_at"]=>
+  string(19) "2022-07-25 09:38:12"
+  ["valid_for"]=>
+  int(365)
+  ["source"]=>
+  int(1)
+  ["status"]=>
+  int(2)
+  ["times_activated"]=>
+  int(5)
+  ["activations_limit"]=>
+  int(5)
+  ["is_expired"]=>
+  bool(false)
+  ["created_at"]=>
+  string(19) "2021-07-25 09:38:12"
+  ["created_by"]=>
+  int(1)
+  ["updated_at"]=>
+  string(19) "2021-07-25 09:38:12"
+  ["updated_by"]=>
+  int(1)
+  ["activations"]=>
+  array(5) {
+    [0]=>
+    array(11) {
+      ["id"]=>
+      int(11)
+      ["token"]=>
+      string(40) "fa587c7786608c8fef4684f2d5452578321a3635"
+      ["license_id"]=>
+      int(33)
+      ["label"]=>
+      NULL
+      ["source"]=>
+      int(2)
+      ["ip_address"]=>
+      string(9) "127.0.0.1"
+      ["user_agent"]=>
+      NULL
+      ["meta_data"]=>
+      array(0) {
+      }
+      ["created_at"]=>
+      string(19) "2021-07-30 16:37:53"
+      ["updated_at"]=>
+      string(19) "2021-08-22 17:27:35"
+      ["deactivated_at"]=>
+      NULL
+    }
+    [1]=>
+    array(11) {
+      ["id"]=>
+      int(12)
+      ["token"]=>
+      string(40) "7ebb5cc3be72451894ce1241165de263731ee87e"
+      ["license_id"]=>
+      int(33)
+      ["label"]=>
+      NULL
+      ["source"]=>
+      int(2)
+      ["ip_address"]=>
+      string(9) "127.0.0.1"
+      ["user_agent"]=>
+      NULL
+      ["meta_data"]=>
+      array(0) {
+      }
+      ["created_at"]=>
+      string(19) "2021-07-30 16:39:09"
+      ["updated_at"]=>
+      NULL
+      ["deactivated_at"]=>
+      NULL
+    }
+    [2]=>
+    array(11) {
+      ["id"]=>
+      int(13)
+      ["token"]=>
+      string(40) "01c34073496f26baaf91a1db1fead82bd6bf9e34"
+      ["license_id"]=>
+      int(33)
+      ["label"]=>
+      NULL
+      ["source"]=>
+      int(2)
+      ["ip_address"]=>
+      string(9) "127.0.0.1"
+      ["user_agent"]=>
+      NULL
+      ["meta_data"]=>
+      array(0) {
+      }
+      ["created_at"]=>
+      string(19) "2021-07-30 16:39:24"
+      ["updated_at"]=>
+      NULL
+      ["deactivated_at"]=>
+      NULL
+    }
+    ...
+  }
+}
 ```
 
 ### 3. Activating License
