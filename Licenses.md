@@ -130,7 +130,7 @@ Array
 
 To activate a License through the REST API you can do something like this:
 
-Note: Please store the token somewhere secure because it will be needed for deactivation and validation of the license.
+**Note**: Please store the token somewhere secure because it will be needed for deactivation and validation of the license.
 
 ```php
 $response = $service->licenses()->activate('DWA9-AAZZ-3199-Z312', ['label' => 'Device #15'] );
