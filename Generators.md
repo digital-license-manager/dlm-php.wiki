@@ -20,7 +20,7 @@ $api = new Service( 'http://dlm.test', 'ck_XXXX', 'cs_XXXX' );
 
 ### 1. Retrieving Generators
 
-To retrieve list of licenses from the REST API you can do:
+To retrieve a list of generators from the REST API you can do:
 
 ```php
 $response = $api->generators()->get(['per_page' => 10]);
@@ -195,7 +195,7 @@ Array
 
 ### 6. Generating Licenses
 
-To generate specific amount of Licenses through the REST API you can do:
+To generate a specific amount of Licenses through the REST API you can do:
 
 **Note**: Status values are numeric. (1 for SOLD, 2 for DELIVERED, 3 for ACTIVE, 4 for INACTIVE, and 5 for DISABLED.)
 
