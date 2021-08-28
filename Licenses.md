@@ -210,7 +210,23 @@ Array
 )
 ```
 
-### 5. Activating License
+### 5. Deleting Licenses
+
+To deletea License through the REST API you can do:
+
+```php
+$response = $api->licenses()->delete('DASK-1281-JCAJ-8888');
+```
+
+##### Output
+
+```php
+Array
+(
+)
+```
+
+### 6. Activating License
 
 To activate a License through the REST API you can do:
 
@@ -258,7 +274,7 @@ Array
 ```
 
 
-### 6. Deactivating Activation
+### 7. Deactivating Activation
 
 To deactivate existing Activation through the REST API you need to supply an activation token:
 
@@ -304,7 +320,7 @@ Array
 )
 ```
 
-### 7. Validating Activation
+### 8. Validating Activation
 
 To validate existing activation through the REST API you need to supply an activation token:
 
