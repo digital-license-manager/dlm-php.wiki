@@ -198,7 +198,14 @@ Array
 To generate specific amount of Licenses through the REST API you can do:
 
 ```php
-$response = $api->generators()->generate( 2, ['amount' => 5, 'status' => 1, 'save' => 1 ] );
+$response = $api->generators()->generate( 1, [
+	'save'   => 1,
+	'amount' => 5,
+	'status' => 4,
+	//'product_id' => '',
+	//'order_id'   => '',
+	//'user_id'    => '',
+] );
 print_r($response->get_data());
 ```
 
@@ -207,34 +214,11 @@ print_r($response->get_data());
 ```php
 Array
 (
-    [id] => 16
-    [token] => 94face23474767399c106d7598685764853b49b5
-    [license_id] => 33
-    [label] => 'My Device'
-    [source] => 2
-    [ip_address] => 127.0.0.1
-    [user_agent] => DLM cURL Client v10
-    [meta_data] => Array ()
-    [created_at] => 2021-08-23 10:55:18
-    [updated_at] => NULL
-    [deactivated_at] => NULL
-    [license] => Array
-        (
-            [id] => 33
-            [order_id] => 56
-            [product_id] => 12
-            [user_id] => 1
-            [license_key] => DWA9-AAZZ-3199-Z312
-            [expires_at] => 2022-07-25 09:38:12
-            [valid_for] => 365
-            [source] => 1
-            [status] => 2
-            [times_activated] => 2
-            [activations_limit] => 5
-            [is_expired] => false
-            [created_at] => 2021-07-25 09:38:12
-            [updated_at] => 2021-07-25 09:38:12
-        )
+    [0] => DZWW-BWC1-DD0W-ZZCA
+    [1] => W902-A112-C0A9-CCZC
+    [2] => 5B2A-DAB5-B91B-CA35
+    [3] => 0BWA-9C2C-3393-1A92
+    [4] => CD22-A9C1-D3AD-CB3C
 )
 ```
 
