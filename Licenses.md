@@ -133,7 +133,51 @@ Array
 )
 ```
 
-### 3. Activating License
+### 3. Creating Licenses
+
+To create a License through the REST API you can do something like this:
+
+```php
+$response = $api->licenses()->create([
+    'order_id'          => 39,
+    'product_id'        => 12,
+    'user_id'           => 1,
+    'license_key'       => 'DASK-1281-JCAJ-8888',
+    'valid_for'         => '365',
+    //'expires_at'        => '2022-04-05 11:00:00', // Mutually exclusive with valid_for.
+    'activations_limit' => '3',
+    'status'            => 1
+]);
+print_r($response->get_data());
+```
+
+##### Output
+
+```php
+Array
+(
+    [id] => 35
+    [order_id] => 39
+    [product_id] => 12
+    [user_id] => 1
+    [license_key] => DASK-1281-JCAJ-8888
+    [expires_at] => 2022-08-28 07:00:46
+    [valid_for] => 365
+    [source] => 3
+    [status] => 1
+    [times_activated] => 0
+    [activations_limit] => 3
+    [is_expired] => 
+    [created_at] => 2021-08-28 07:00:46
+    [created_by] => 1
+    [updated_at] => 
+    [updated_by] => 
+)
+```
+
+### 4. Updating Licenses
+
+### 5. Activating License
 
 To activate a License through the REST API you can do something like this:
 
@@ -181,7 +225,7 @@ Array
 ```
 
 
-### 4. Deactivating Activation
+### 6. Deactivating Activation
 
 To deactivate existing Activation through the REST API you need to supply an activation token, something like this:
 
@@ -227,7 +271,7 @@ Array
 )
 ```
 
-### 4. Validating Activation
+### 7. Validating Activation
 
 To validate existing activation through the REST API you need to supply an activation token something like this:
 
