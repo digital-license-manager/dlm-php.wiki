@@ -233,7 +233,7 @@ To activate a License through the REST API you can do:
 **Note**: Please store the token somewhere secure because it will be needed for deactivation and validation of the license.
 
 ```php
-$response = $api->licenses()->activate('DWA9-AAZZ-3199-Z312', ['label' => 'Device #15'] );
+$response = $api->licenses()->activate('DWA9-AAZZ-3199-Z312', ['label' => 'My Device'] );
 print_r($response->get_data());
 ```
 
@@ -243,9 +243,9 @@ print_r($response->get_data());
 Array
 (
     [id] => 16
-    [token] => f42bf5a325f42747972de774ce344a5fef6a3bbd
+    [token] => 94face23474767399c106d7598685764853b49b5
     [license_id] => 33
-    [label] => 'Device #15'
+    [label] => 'My Device'
     [source] => 2
     [ip_address] => 127.0.0.1
     [user_agent] => DLM cURL Client v10
@@ -264,9 +264,9 @@ Array
             [valid_for] => 365
             [source] => 1
             [status] => 2
-            [times_activated] => 3
+            [times_activated] => 2
             [activations_limit] => 5
-            [is_expired] => 0
+            [is_expired] => false
             [created_at] => 2021-07-25 09:38:12
             [updated_at] => 2021-07-25 09:38:12
         )
@@ -280,7 +280,7 @@ To deactivate existing Activation through the REST API you need to supply an act
 
 **Note**: The `deactivate($token)` method accepts the activation token that you previously obtained when activating the license.
 ```php
-$response = $api->licenses()->deactivate('f42bf5a325f42747972de774ce344a5fef6a3bbd');
+$response = $api->licenses()->deactivate('94face23474767399c106d7598685764853b49b5');
 print_r($response->get_data());
 ```
 
@@ -289,17 +289,17 @@ print_r($response->get_data());
 ```php
 Array
 (
-    [id] => 16
-    [token] => f42bf5a325f42747972de774ce344a5fef6a3bbd
+    [id] => 20
+    [token] => 94face23474767399c106d7598685764853b49b5
     [license_id] => 33
-    [label] => 'Device #15'
+    [label] => 'My Device'
     [source] => 2
     [ip_address] => 127.0.0.1
     [user_agent] => DLM cURL Client v10
-    [meta_data] => Array ()
-    [created_at] => 2021-08-23 10:55:18
-    [updated_at] => NULL
-    [deactivated_at] => NULL
+    [meta_data] => Array()
+    [created_at] => 2021-08-28 06:32:40
+    [updated_at] => 2021-08-28 10:59:53
+    [deactivated_at] => 2021-08-28 10:59:53
     [license] => Array
         (
             [id] => 33
@@ -311,12 +311,13 @@ Array
             [valid_for] => 365
             [source] => 1
             [status] => 2
-            [times_activated] => 3
+            [times_activated] => 2
             [activations_limit] => 5
-            [is_expired] => 0
+            [is_expired] => false
             [created_at] => 2021-07-25 09:38:12
             [updated_at] => 2021-07-25 09:38:12
         )
+
 )
 ```
 
