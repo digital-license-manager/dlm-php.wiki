@@ -20,7 +20,7 @@ $service = new Service( 'http://dlm.test', 'ck_XXXX', 'cs_XXXX' );
 
 ### 1. Retrieving Licenses
 
-To retrieve list of licenses from the REST API you can do something like this:
+To retrieve list of licenses from the REST API you can do:
 
 ```php
 $response = $service->lisenses()->get(['per_page' => 10]);
@@ -72,7 +72,7 @@ Array
 
 ### 2. Retrieving Single License
 
-To retrieve single license from the REST API you can do something like this:
+To retrieve single license from the REST API you can do:
 
 ```php
 $response = $api->licenses()->find( 'DWA9-AAZZ-3199-Z312' );
@@ -135,7 +135,7 @@ Array
 
 ### 3. Creating Licenses
 
-To create a License through the REST API you can do something like this:
+To create a License through the REST API you can do:
 
 **Note**: Status values are numeric. (1 for SOLD, 2 for DELIVERED, 3 for ACTIVE, 4 for INACTIVE, and 5 for DISABLED.)
 
@@ -178,7 +178,7 @@ Array
 
 ### 4. Updating Licenses
 
-To update a License through the REST API you can do something like this:
+To update a License through the REST API you can do:
 
 **Note**: Status values are numeric. (1 for SOLD, 2 for DELIVERED, 3 for ACTIVE, 4 for INACTIVE, and 5 for DISABLED.)
 
@@ -212,7 +212,7 @@ Array
 
 ### 5. Activating License
 
-To activate a License through the REST API you can do something like this:
+To activate a License through the REST API you can do:
 
 **Note**: Please store the token somewhere secure because it will be needed for deactivation and validation of the license.
 
@@ -260,7 +260,7 @@ Array
 
 ### 6. Deactivating Activation
 
-To deactivate existing Activation through the REST API you need to supply an activation token, something like this:
+To deactivate existing Activation through the REST API you need to supply an activation token:
 
 **Note**: The `deactivate($token)` method accepts the activation token that you previously obtained when activating the license.
 ```php
@@ -306,7 +306,7 @@ Array
 
 ### 7. Validating Activation
 
-To validate existing activation through the REST API you need to supply an activation token something like this:
+To validate existing activation through the REST API you need to supply an activation token:
 
 **Note**: The `validate($token)` method accepts the activation token that you previously obtained when activating the license.
 ```php
