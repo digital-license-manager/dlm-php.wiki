@@ -137,6 +137,8 @@ Array
 
 To create a License through the REST API you can do something like this:
 
+**Note**: Status values are numeric. (1 for SOLD, 2 for DELIVERED, 3 for ACTIVE, 4 for INACTIVE, and 5 for DISABLED.)
+
 ```php
 $response = $api->licenses()->create([
     'order_id'          => 39,
@@ -167,15 +169,46 @@ Array
     [status] => 1
     [times_activated] => 0
     [activations_limit] => 3
-    [is_expired] => 
+    [is_expired] => false
     [created_at] => 2021-08-28 07:00:46
     [created_by] => 1
-    [updated_at] => 
-    [updated_by] => 
+    [updated_at] => NULL
 )
 ```
 
 ### 4. Updating Licenses
+
+To update a License through the REST API you can do something like this:
+
+**Note**: Status values are numeric. (1 for SOLD, 2 for DELIVERED, 3 for ACTIVE, 4 for INACTIVE, and 5 for DISABLED.)
+
+```php
+$response = $api->licenses()->update('DASK-1281-JCAJ-8888', [
+    'expires_at' => '2022-04-05 12:00:00',
+]);
+```
+
+##### Output
+
+```php
+Array
+(
+    [id] => 35
+    [order_id] => 39
+    [product_id] => 12
+    [user_id] => 1
+    [license_key] => DASK-1281-JCAJ-8888
+    [expires_at] => 2022-04-05 12:00:00
+    [valid_for] => 365
+    [source] => 3
+    [status] => 1
+    [times_activated] => 0
+    [activations_limit] => 3
+    [is_expired] => false
+    [created_at] => 2021-08-28 07:00:46
+    [updated_at] => 2021-08-28 07:24:48
+)
+```
 
 ### 5. Activating License
 
