@@ -12,7 +12,7 @@ The authentication documentation can be found [here](https://docs.codeverve.com/
 
 ```php
 use IdeoLogix\DigitalLicenseManagerClient\Service;
-$service = new Service( 'http://dlm.test', 'ck_XXXX', 'cs_XXXX' );
+$api = new Service( 'http://dlm.test', 'ck_XXXX', 'cs_XXXX' );
 
 ```
 
@@ -23,7 +23,7 @@ $service = new Service( 'http://dlm.test', 'ck_XXXX', 'cs_XXXX' );
 To retrieve list of licenses from the REST API you can do:
 
 ```php
-$response = $service->lisenses()->get(['per_page' => 10]);
+$response = $api->lisenses()->get(['per_page' => 10]);
 print_r($response->get_data());
 ```
 
@@ -233,7 +233,7 @@ To activate a License through the REST API you can do:
 **Note**: Please store the token somewhere secure because it will be needed for deactivation and validation of the license.
 
 ```php
-$response = $service->licenses()->activate('DWA9-AAZZ-3199-Z312', ['label' => 'Device #15'] );
+$response = $api->licenses()->activate('DWA9-AAZZ-3199-Z312', ['label' => 'Device #15'] );
 print_r($response->get_data());
 ```
 
@@ -280,7 +280,7 @@ To deactivate existing Activation through the REST API you need to supply an act
 
 **Note**: The `deactivate($token)` method accepts the activation token that you previously obtained when activating the license.
 ```php
-$response = $service->licenses()->deactivate('f42bf5a325f42747972de774ce344a5fef6a3bbd');
+$response = $api->licenses()->deactivate('f42bf5a325f42747972de774ce344a5fef6a3bbd');
 print_r($response->get_data());
 ```
 
@@ -326,7 +326,7 @@ To validate existing activation through the REST API you need to supply an activ
 
 **Note**: The `validate($token)` method accepts the activation token that you previously obtained when activating the license.
 ```php
-$response = $service->licenses()->validate('f42bf5a325f42747972de774ce344a5fef6a3bbd');
+$response = $api->licenses()->validate('f42bf5a325f42747972de774ce344a5fef6a3bbd');
 print_r($response->get_data());
 ```
 
