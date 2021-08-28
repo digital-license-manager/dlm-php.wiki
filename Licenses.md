@@ -332,3 +332,7 @@ Array
     [deactivated_at] => NULL
 )
 ```
+
+### Handling Errors
+
+For more information check this [document](https://github.com/gdarko/dlm-php/wiki/Responses).
