@@ -333,6 +333,6 @@ Array
 )
 ```
 
-### Handling Errors
+## Responses
 
 For more information check this [document](https://github.com/gdarko/dlm-php/wiki/Responses).
