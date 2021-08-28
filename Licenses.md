@@ -1,6 +1,8 @@
 This documents how to use the licenses API.
 
-To start using the classes and call the plugin endpoints first you need an instance of the main class.
+To start using the library and call the plugin endpoints first you need an instance of the main class.
+
+If you need help installing the library, check this [document](https://github.com/gdarko/dlm-php/wiki/Installation).
 
 ## Initializing
 
