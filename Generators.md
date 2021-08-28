@@ -170,7 +170,7 @@ Array
 To delete Generator through the REST API you can do:
 
 ```php
-$response = $api->licenses()->delete(5);
+$response = $api->generators()->delete(5);
 ```
 
 ##### Output
@@ -178,17 +178,27 @@ $response = $api->licenses()->delete(5);
 ```php
 Array
 (
+    [id] => 5
+    [name] => Android Apps
+    [charset] => ABCD1234
+    [chunks] => 4
+    [chunk_length] => 4
+    [activations_limit] => 1
+    [separator] => -
+    [prefix] => NULL
+    [suffix] => NULL
+    [expires_in] => 365
+    [created_at] => 2021-08-28 12:06:43
+    [updated_at] => 2021-08-28 13:31:01
 )
 ```
 
-### 6. Activating License
+### 6. Generating Licenses
 
-To activate a License through the REST API you can do:
-
-**Note**: Please store the token somewhere secure because it will be needed for deactivation and validation of the license.
+To generate specific amount of Licenses through the REST API you can do:
 
 ```php
-$response = $api->licenses()->activate('DWA9-AAZZ-3199-Z312', ['label' => 'My Device'] );
+$response = $api->generators()->generate( 2, ['amount' => 5, 'status' => 1, 'save' => 1 ] );
 print_r($response->get_data());
 ```
 
