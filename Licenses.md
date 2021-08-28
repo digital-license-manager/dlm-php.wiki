@@ -327,7 +327,7 @@ To validate existing activation through the REST API you need to supply an activ
 
 **Note**: The `validate($token)` method accepts the activation token that you previously obtained when activating the license.
 ```php
-$response = $api->licenses()->validate('f42bf5a325f42747972de774ce344a5fef6a3bbd');
+$response = $api->licenses()->validate('94face23474767399c106d7598685764853b49b5');
 print_r($response->get_data());
 ```
 
