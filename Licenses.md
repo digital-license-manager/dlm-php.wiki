@@ -174,9 +174,9 @@ Array
 ```
 
 
-### 4. Dectivating License
+### 4. Deactivating existing Activation
 
-To deactivate a License through the REST API you can do something like this:
+To deactivate existing Activation through the REST API you need to supply activation token, something like this:
 
 **Note**: The deactivate( $token ) method requires the activation token that you previously stored passed as a paremeter.
 ```php
@@ -217,5 +217,34 @@ Array
             [created_at] => 2021-07-25 09:38:12
             [updated_at] => 2021-07-25 09:38:12
         )
+)
+```
+
+### 4. Dectivating License
+
+To deactivate a License through the REST API you can do something like this:
+
+**Note**: The deactivate( $token ) method requires the activation token that you previously stored passed as a paremeter.
+```php
+$response = $service->licenses()->deactivate('f42bf5a325f42747972de774ce344a5fef6a3bbd');
+print_r($response->get_data());
+```
+
+##### Output
+
+```php
+Array
+(
+    [id] => 20
+    [token] => 94face23474767399c106d7598685764853b49b5
+    [license_id] => 33
+    [label] => My Device
+    [source] => 2
+    [ip_address] => 127.0.0.1
+    [user_agent] => DLM cURL Client v10
+    [meta_data] => Array()
+    [created_at] => 2021-08-28 06:32:40
+    [updated_at] => NULL
+    [deactivated_at] => NULL
 )
 ```
