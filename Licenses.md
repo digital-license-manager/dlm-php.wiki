@@ -1,4 +1,4 @@
-This documents how to use the licenses API.
+This documents how to use the Licenses API.
 
 To start using the library and call the plugin endpoints first you need an instance of the main class.
 
