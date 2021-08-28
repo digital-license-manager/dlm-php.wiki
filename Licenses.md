@@ -174,11 +174,11 @@ Array
 ```
 
 
-### 4. Deactivating existing Activation
+### 4. Deactivating Activation
 
-To deactivate existing Activation through the REST API you need to supply activation token, something like this:
+To deactivate existing Activation through the REST API you need to supply an activation token, something like this:
 
-**Note**: The deactivate( $token ) method requires the activation token that you previously stored passed as a paremeter.
+**Note**: The deactivate( $token ) method accepts the activation token that you previously obtained when activating the license.
 ```php
 $response = $service->licenses()->deactivate('f42bf5a325f42747972de774ce344a5fef6a3bbd');
 print_r($response->get_data());
@@ -220,13 +220,13 @@ Array
 )
 ```
 
-### 4. Dectivating License
+### 4. Validating Activation
 
-To deactivate a License through the REST API you can do something like this:
+To validate existing activation through the REST API you need to supply an activation token something like this:
 
-**Note**: The deactivate( $token ) method requires the activation token that you previously stored passed as a paremeter.
+**Note**: The validate( $token ) method accepts the activation token that you previously obtained when activating the license.
 ```php
-$response = $service->licenses()->deactivate('f42bf5a325f42747972de774ce344a5fef6a3bbd');
+$response = $service->licenses()->validate('f42bf5a325f42747972de774ce344a5fef6a3bbd');
 print_r($response->get_data());
 ```
 
