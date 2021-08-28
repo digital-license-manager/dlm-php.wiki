@@ -8,11 +8,11 @@ The following example outlines how to properly handle the API responses.
 use IdeoLogix\DigitalLicenseManagerClient\Http\Responses\Result;
 use IdeoLogix\DigitalLicenseManagerClient\Http\Responses\Error;
 
-if($response instanceof Error ) {
-	print_r($response->get_code());
-	print_r($response->get_message());
+if( $response instanceof Error ) {
+	print_r( $response->get_code() );
+	print_r( $response->get_message() );
 } else {
-	print_r($response->get_data());
+	print_r( $response->get_data() );
 }
 
 ```
