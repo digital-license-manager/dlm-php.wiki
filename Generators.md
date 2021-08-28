@@ -197,6 +197,8 @@ Array
 
 To generate specific amount of Licenses through the REST API you can do:
 
+**Note**: Status values are numeric. (1 for SOLD, 2 for DELIVERED, 3 for ACTIVE, 4 for INACTIVE, and 5 for DISABLED.)
+
 ```php
 $response = $api->generators()->generate( 1, [
 	'save'   => 1,
