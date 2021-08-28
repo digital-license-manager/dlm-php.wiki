@@ -6,9 +6,14 @@ If you need help installing the library, check this [document](https://github.co
 
 ## Initializing
 
+In order to get started, you will need to create an instance of the Service `IdeoLogix\DigitalLicenseManagerClient\Service` and authenticate.
+
+The authentication documentation can be found [here](https://docs.codeverve.com/digital-license-manager/rest-api/authentication/).
+
 ```php
 use IdeoLogix\DigitalLicenseManagerClient\Service;
 $service = new Service( 'http://dlm.test', 'ck_XXXX', 'cs_XXXX' );
+
 ```
 
 ## License API
