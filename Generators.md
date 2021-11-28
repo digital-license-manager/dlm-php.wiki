@@ -178,18 +178,6 @@ $response = $api->generators()->delete(5);
 ```php
 Array
 (
-    [id] => 5
-    [name] => Android Apps
-    [charset] => ABCD1234
-    [chunks] => 4
-    [chunk_length] => 4
-    [activations_limit] => 1
-    [separator] => -
-    [prefix] => NULL
-    [suffix] => NULL
-    [expires_in] => 365
-    [created_at] => 2021-08-28 12:06:43
-    [updated_at] => 2021-08-28 13:31:01
 )
 ```
 
