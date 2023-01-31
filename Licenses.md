@@ -350,6 +350,6 @@ Array
 )
 ```
 
-## Responses
+## Responses / Error Handling
 
-For more information check this [document](https://github.com/gdarko/dlm-php/wiki/Responses).
+For more information check this [document](https://github.com/ideologix/dlm-php/wiki/Responses).
